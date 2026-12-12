@@ -2,7 +2,7 @@
 
 Aplicación web para registrar pacientes, agendar citas y llevar el historial de atenciones de un centro de salud. Backend y frontend se sirven desde la misma Azure App Service; los datos se persisten en Azure SQL Database.
 
-- **Aplicación:** <https://sangabriel-api.azurewebsites.net>
+- **Aplicación en vivo:** <https://sangabriel-api-ajgt.azurewebsites.net/>
 - **Informe técnico:** [`docs/informe-tecnico.md`](docs/informe-tecnico.md)
 - **Arquitectura:** [`docs/diagrama-arquitectura.md`](docs/diagrama-arquitectura.md)
 - **CI/CD:** [`docs/ci-cd.md`](docs/ci-cd.md)
@@ -29,7 +29,7 @@ docs/         Informe, arquitectura, CI/CD y capturas
 
 ## Ejecución local
 
-Requiere Node.js 24 y una base SQL accesible.
+Requiere Node.js 18 o superior (probado con Node 24) y una base SQL accesible.
 
 ```bash
 cd src
