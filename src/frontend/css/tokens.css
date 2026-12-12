@@ -8,22 +8,22 @@
 
   /* Superficies y texto */
   --surface-primary: #ffffff;
-  --surface-secondary: #f1f6f8;
-  --surface-tertiary: #e6eef2;
-  --surface-inverse: #0a212b;
-  --text-main: #12262f;
-  --text-muted: #5a6f7b;
-  --text-inverse: #f3fbfc;
-  --text-inverse-muted: #9bb5c0;
+  --surface-secondary: #eef2f8;
+  --surface-tertiary: #e2e8f1;
+  --surface-inverse: #0a1523;
+  --text-main: #0f1c2e;
+  --text-muted: #5a6b7f;
+  --text-inverse: #f2f7fd;
+  --text-inverse-muted: #9fb2c8;
 
-  /* Acento (teal esmeralda) */
-  --accent-primary: #0e9488;
-  --accent-primary-hover: #0b7d72;
-  --accent-primary-active: #096960;
-  --accent-soft: #e2f6f2;
+  /* Acento (azul corporativo) */
+  --accent-primary: #2563eb;
+  --accent-primary-hover: #1d4ed8;
+  --accent-primary-active: #1e40af;
+  --accent-soft: #e6efff;
   --accent-contrast: #ffffff;
-  --accent-gradient: linear-gradient(135deg, #18c1a9 0%, #0e9488 55%, #0b7d72 100%);
-  --accent-gradient-soft: linear-gradient(135deg, #e7faf5 0%, #dcf2fb 100%);
+  --accent-gradient: linear-gradient(135deg, #3b82f6 0%, #2563eb 55%, #1d4ed8 100%);
+  --accent-gradient-soft: linear-gradient(135deg, #e8f1ff 0%, #eef2ff 100%);
 
   /* Semánticos */
   --success: #15875a;
@@ -34,34 +34,34 @@
   --warning-soft: #fbf2dc;
 
   /* Bordes */
-  --border-subtle: #d9e6ec;
-  --border-strong: #c1d3dc;
+  --border-subtle: #dbe3ee;
+  --border-strong: #c2d0e0;
   --border-width: 1px;
 
   /* Barra lateral */
   --sidebar-bg:
-    radial-gradient(120% 42% at 50% 0%, rgba(24, 193, 169, 0.26), transparent 62%),
-    linear-gradient(180deg, #0b2530 0%, #0a2c36 48%, #071a21 100%);
-  --sidebar-text: #eaf6f8;
-  --sidebar-text-muted: #94adb8;
+    radial-gradient(120% 42% at 50% 0%, rgba(59, 130, 246, 0.28), transparent 62%),
+    linear-gradient(180deg, #0e1b2b 0%, #102338 48%, #0a1523 100%);
+  --sidebar-text: #eaf2fb;
+  --sidebar-text-muted: #93a7bd;
   --sidebar-hover: rgba(255, 255, 255, 0.07);
   --sidebar-active: rgba(255, 255, 255, 0.11);
   --sidebar-border: rgba(255, 255, 255, 0.09);
-  --sidebar-accent: #37d6bd;
+  --sidebar-accent: #60a5fa;
 
   /* Avatar */
-  --avatar-bg: linear-gradient(135deg, #d8f4ee 0%, #cfeaf7 100%);
-  --avatar-text: #087a70;
+  --avatar-bg: linear-gradient(135deg, #dbeafe 0%, #e0e7ff 100%);
+  --avatar-text: #1d4ed8;
 
   /* Foco y overlay */
-  --focus-ring: rgba(14, 148, 136, 0.26);
-  --overlay: rgba(6, 26, 34, 0.52);
+  --focus-ring: rgba(37, 99, 235, 0.26);
+  --overlay: rgba(6, 16, 30, 0.52);
 
   /* Sombras */
-  --shadow-sm: 0 1px 2px rgba(11, 40, 52, 0.06), 0 1px 3px rgba(11, 40, 52, 0.04);
-  --shadow-md: 0 8px 22px rgba(11, 40, 52, 0.1), 0 2px 6px rgba(11, 40, 52, 0.05);
-  --shadow-lg: 0 24px 56px rgba(11, 40, 52, 0.18), 0 8px 18px rgba(11, 40, 52, 0.08);
-  --shadow-accent: 0 10px 24px rgba(14, 148, 136, 0.28);
+  --shadow-sm: 0 1px 2px rgba(15, 28, 46, 0.06), 0 1px 3px rgba(15, 28, 46, 0.04);
+  --shadow-md: 0 8px 22px rgba(15, 28, 46, 0.1), 0 2px 6px rgba(15, 28, 46, 0.05);
+  --shadow-lg: 0 24px 56px rgba(15, 28, 46, 0.18), 0 8px 18px rgba(15, 28, 46, 0.08);
+  --shadow-accent: 0 10px 24px rgba(37, 99, 235, 0.28);
 
   /* Tipografía */
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
