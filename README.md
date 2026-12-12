@@ -3,9 +3,6 @@
 Aplicación web para registrar pacientes, agendar citas y llevar el historial de atenciones de un centro de salud. Backend y frontend se sirven desde la misma Azure App Service; los datos se persisten en Azure SQL Database.
 
 - **Aplicación en vivo:** <https://sangabriel-api-ajgt.azurewebsites.net/>
-- **Informe técnico:** [`docs/informe-tecnico.md`](docs/informe-tecnico.md)
-- **Arquitectura:** [`docs/diagrama-arquitectura.md`](docs/diagrama-arquitectura.md)
-- **CI/CD:** [`docs/ci-cd.md`](docs/ci-cd.md)
 
 ## Arquitectura real
 
@@ -23,7 +20,7 @@ Aplicación web para registrar pacientes, agendar citas y llevar el historial de
 ```text
 src/          API Express, acceso a SQL y frontend estático
 infra/        Scripts de Azure CLI por fase
-docs/         Informe, arquitectura, CI/CD y capturas
+capturas/     Capturas y evidencias del proyecto
 .github/      Pipeline de build y despliegue
 ```
 
