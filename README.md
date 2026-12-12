@@ -18,10 +18,12 @@ Aplicación web para registrar pacientes, agendar citas y llevar el historial de
 ## Estructura
 
 ```text
-src/          API Express, acceso a SQL y frontend estático
-infra/        Scripts de Azure CLI por fase
-capturas/     Capturas y evidencias del proyecto
-.github/      Pipeline de build y despliegue
+src/                 API Express, acceso a SQL y frontend estático
+infra/               Scripts de Azure CLI por fase
+ARQUITECTURA/        Diagrama de arquitectura
+Evidencias_capturas/ Capturas y evidencias del proyecto
+Informe_Tecnico/     Informe técnico (PDF)
+.github/             Pipeline de build y despliegue
 ```
 
 ## Ejecución local
