@@ -1,0 +1,91 @@
+{
+  "skills": {
+    "appinsights-instrumentation": {
+      "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+      "computedHash": "43580312e3dc10469be689241e1f52d5d13b65d9fe0134a7b63686e761ce9302",
+      "ref": "main",
+      "skillPath": ".github/plugins/azure-skills/skills/appinsights-instrumentation/SKILL.md",
+      "source": "microsoft/azure-skills",
+      "sourceType": "github"
+    },
+    "azure-appservice-deploy": {
+      "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+      "computedHash": "eb94a4dbb0b4090b547bf149ffb40de78b695411bc98e699b757d8391f46ce3a",
+      "ref": "main",
+      "skillPath": ".github/plugins/azure-skills/skills/azure-appservice-deploy/SKILL.md",
+      "source": "microsoft/azure-skills",
+      "sourceType": "github"
+    },
+    "azure-diagnostics": {
+      "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+      "computedHash": "14a9787c221c23592f899a05bdf98a95a03309e7b4a75b9de49af1b94a1f5a60",
+      "ref": "main",
+      "skillPath": ".github/plugins/azure-skills/skills/azure-diagnostics/SKILL.md",
+      "source": "microsoft/azure-skills",
+      "sourceType": "github"
+    },
+    "azure-quotas": {
+      "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+      "computedHash": "abbbdcd83760090a1d6674d6e0bcac1a83414882deba03861d9539eacb00484c",
+      "ref": "main",
+      "skillPath": ".github/plugins/azure-skills/skills/azure-quotas/SKILL.md",
+      "source": "microsoft/azure-skills",
+      "sourceType": "github"
+    },
+    "azure-reliability": {
+      "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+      "computedHash": "df9c69aa90072ed4fe1d58f406f468eff2e4cbece202a509a727ef5a2c2a3e94",
+      "ref": "main",
+      "skillPath": ".github/plugins/azure-skills/skills/azure-reliability/SKILL.md",
+      "source": "microsoft/azure-skills",
+      "sourceType": "github"
+    },
+    "azure-resource-visualizer": {
+      "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+      "computedHash": "de4cab1257eb995003936f1780776963de49c89b6dc73db79b3dfba5655514f6",
+      "ref": "main",
+      "skillPath": ".github/plugins/azure-skills/skills/azure-resource-visualizer/SKILL.md",
+      "source": "microsoft/azure-skills",
+      "sourceType": "github"
+    },
+    "azure-storage": {
+      "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+      "computedHash": "7d664276c7d53fc3299ae032610f4cd638fe1210707d11b5f68a8d3615bbec17",
+      "ref": "main",
+      "skillPath": ".github/plugins/azure-skills/skills/azure-storage/SKILL.md",
+      "source": "microsoft/azure-skills",
+      "sourceType": "github"
+    },
+    "azure-validate": {
+      "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+      "computedHash": "0cb906621911266d762ba55f897cf64e0ea08c4369e7d919faf3a62da84bf6c5",
+      "ref": "main",
+      "skillPath": ".github/plugins/azure-skills/skills/azure-validate/SKILL.md",
+      "source": "microsoft/azure-skills",
+      "sourceType": "github"
+    },
+    "entra-app-registration": {
+      "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+      "computedHash": "275936344b67fe14a0c4ec6977a1c5dc45d145572280017dd328a32f01776c96",
+      "ref": "main",
+      "skillPath": ".github/plugins/azure-skills/skills/entra-app-registration/SKILL.md",
+      "source": "microsoft/azure-skills",
+      "sourceType": "github"
+    },
+    "no-ai-slop": {
+      "commit": "000650b156983f5159695b441477f4e63b25dc85",
+      "computedHash": "325408c3843e4a9d148a439fa665a0722d1248e23da8ef84646c9647ff4b3f88",
+      "skillPath": "skills/no-ai-slop/SKILL.md",
+      "source": "petergyang/no-ai-slop",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

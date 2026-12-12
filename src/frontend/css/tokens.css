@@ -1,0 +1,132 @@
+/* ============================================================
+   Centro de Salud San Gabriel — Design tokens
+   Todo valor de diseño vive aquí. El resto del CSS solo usa var().
+   ============================================================ */
+
+:root {
+  color-scheme: light;
+
+  /* Superficies y texto */
+  --surface-primary: #ffffff;
+  --surface-secondary: #f4f7f9;
+  --surface-tertiary: #eaf0f4;
+  --surface-inverse: #0d2433;
+  --text-main: #16262f;
+  --text-muted: #5d707d;
+  --text-inverse: #f7fbfc;
+  --text-inverse-muted: #9db1bc;
+
+  /* Acento */
+  --accent-primary: #0d7490;
+  --accent-primary-hover: #0a5f77;
+  --accent-primary-active: #084d60;
+  --accent-soft: #e2f1f5;
+  --accent-contrast: #ffffff;
+
+  /* Semánticos */
+  --success: #1d7a4f;
+  --success-soft: #e4f4ec;
+  --danger: #b23b34;
+  --danger-soft: #fbeae8;
+  --warning: #94650c;
+  --warning-soft: #fbf2dd;
+
+  /* Bordes */
+  --border-subtle: #dce5ea;
+  --border-strong: #c5d2da;
+  --border-width: 1px;
+
+  /* Barra lateral */
+  --sidebar-bg: #0d2433;
+  --sidebar-text: #e8f1f5;
+  --sidebar-text-muted: #93a9b5;
+  --sidebar-hover: rgba(255, 255, 255, 0.06);
+  --sidebar-active: rgba(255, 255, 255, 0.1);
+  --sidebar-border: rgba(255, 255, 255, 0.08);
+  --sidebar-accent: #5cc8dd;
+
+  /* Avatar */
+  --avatar-bg: #dceef3;
+  --avatar-text: #0a5f77;
+
+  /* Foco y overlay */
+  --focus-ring: rgba(13, 116, 144, 0.28);
+  --overlay: rgba(9, 28, 40, 0.5);
+
+  /* Sombras */
+  --shadow-sm: 0 1px 2px rgba(13, 36, 51, 0.06);
+  --shadow-md: 0 6px 16px rgba(13, 36, 51, 0.09);
+  --shadow-lg: 0 18px 44px rgba(13, 36, 51, 0.16);
+
+  /* Tipografía */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-md: 1rem;
+  --text-lg: clamp(1.0625rem, 1rem + 0.35vw, 1.1875rem);
+  --text-xl: clamp(1.25rem, 1.1rem + 0.7vw, 1.5625rem);
+  --text-2xl: clamp(1.5rem, 1.25rem + 1.2vw, 2rem);
+  --leading-tight: 1.2;
+  --leading-normal: 1.55;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --tracking-tight: -0.01em;
+  --tracking-wide: 0.06em;
+
+  /* Espaciado base 4px */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-7: 1.75rem;
+  --space-8: 2rem;
+
+  /* Radios */
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-pill: 999px;
+  --radius-circle: 50%;
+
+  /* Layout */
+  --sidebar-width: 15rem;
+  --header-height: 4.75rem;
+  --drawer-width: min(30rem, 100vw);
+  --content-max: 90rem;
+  --icon-size: 1.125rem;
+  --icon-size-sm: 1rem;
+  --icon-size-lg: 1.5rem;
+  --avatar-size: 2.5rem;
+  --avatar-size-lg: 3.5rem;
+  --hit-target: 2.5rem;
+  --hit-target-sm: 2rem;
+  --master-min: 16rem;
+  --master-max: 21rem;
+  --search-max: 24rem;
+  --toast-width: 24rem;
+  --empty-copy-max: 26rem;
+  --textarea-min-height: 6rem;
+  --date-chip-width: 4.5rem;
+  --mini-date-width: 7rem;
+  --empty-icon-size: 3rem;
+  --detail-min-height: 24rem;
+  --focus-outline-width: 2px;
+  --focus-outline-offset: 2px;
+  --selection-bar: 3px;
+
+  /* Movimiento */
+  --transition-fast: 120ms ease;
+  --transition-base: 180ms ease;
+  --transition-slow: 260ms ease;
+
+  /* Capas */
+  --z-header: 10;
+  --z-sidebar: 20;
+  --z-toast: 1000;
+}

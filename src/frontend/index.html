@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d2433" />
+  <title>Centro de Salud San Gabriel — Gestión clínica</title>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Sprite de iconos Lucide (inline, sin dependencias en runtime) -->
+  <svg hidden xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-stethoscope" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></symbol>
+    <symbol id="i-calendar-days" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M8 13h.01"/><path d="M12 13h.01"/><path d="M16 13h.01"/><path d="M8 17h.01"/><path d="M12 17h.01"/><path d="M16 17h.01"/></symbol>
+    <symbol id="i-clipboard-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-trash-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 11v6"/><path d="M14 11v6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-file-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+    <symbol id="i-triangle-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-circle-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></symbol>
+  </svg>
+
+  <div class="app">
+    <aside class="sidebar" aria-label="Navegación principal">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon"><use href="#i-stethoscope" /></svg>
+        </span>
+        <span class="brand-text">
+          <strong>San Gabriel</strong>
+          <span>Gestión clínica</span>
+        </span>
+      </div>
+
+      <nav class="nav" aria-label="Secciones">
+        <button type="button" class="nav-item" data-action="set-view" data-view="pacientes" aria-current="page">
+          <svg class="icon" aria-hidden="true"><use href="#i-users" /></svg>
+          <span class="nav-label">Pacientes</span>
+          <span class="nav-count" data-count="pacientes">0</span>
+        </button>
+        <button type="button" class="nav-item" data-action="set-view" data-view="citas">
+          <svg class="icon" aria-hidden="true"><use href="#i-calendar-days" /></svg>
+          <span class="nav-label">Agenda</span>
+          <span class="nav-count" data-count="citas">0</span>
+        </button>
+        <button type="button" class="nav-item" data-action="set-view" data-view="atenciones">
+          <svg class="icon" aria-hidden="true"><use href="#i-clipboard-list" /></svg>
+          <span class="nav-label">Atenciones</span>
+          <span class="nav-count" data-count="atenciones">0</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="status" id="api-status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="api-status-text">Conectando…</span>
+        </div>
+        <p class="sidebar-meta">Datos en Azure · App Service</p>
+      </div>
+    </aside>
+
+    <header class="header">
+      <div class="header-heading">
+        <p class="eyebrow">Panel de trabajo</p>
+        <h1 id="view-title">Pacientes</h1>
+      </div>
+      <div class="header-tools">
+        <label class="search" for="global-search">
+          <svg class="icon" aria-hidden="true"><use href="#i-search" /></svg>
+          <input id="global-search" type="search" placeholder="Buscar pacientes por nombre o DNI…" autocomplete="off" />
+          <kbd class="search-key" aria-hidden="true">/</kbd>
+        </label>
+        <button type="button" class="btn btn-primary" data-action="primary">
+          <svg class="icon" aria-hidden="true"><use href="#i-plus" /></svg>
+          <span id="primary-label">Nuevo paciente</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="main" id="main">
+      <!-- Vista: pacientes (master-detail) -->
+      <section class="view" data-view="pacientes">
+        <div class="split">
+          <section class="panel panel-list" aria-labelledby="titulo-directorio">
+            <header class="panel-head">
+              <h2 id="titulo-directorio">Directorio</h2>
+              <span class="chip" id="count-pacientes">0</span>
+            </header>
+            <ul class="patient-list" id="lista-pacientes" aria-label="Pacientes"></ul>
+            <div class="empty" id="empty-pacientes" hidden>
+              <span class="empty-icon" aria-hidden="true">
+                <svg class="icon"><use href="#i-users" /></svg>
+              </span>
+              <p class="empty-title">Sin pacientes</p>
+              <p class="empty-copy">Registra el primer paciente para comenzar a agendar citas.</p>
+              <button type="button" class="btn btn-secondary" data-action="open-drawer" data-drawer="paciente">Registrar paciente</button>
+            </div>
+          </section>
+          <section class="panel panel-detail" id="detalle-paciente" aria-live="polite"></section>
+        </div>
+      </section>
+
+      <!-- Vista: agenda -->
+      <section class="view" data-view="citas" hidden>
+        <section class="panel" aria-labelledby="titulo-agenda">
+          <header class="panel-head">
+            <div>
+              <h2 id="titulo-agenda">Agenda de citas</h2>
+              <p class="panel-sub">Citas ordenadas por fecha, con acceso directo a la atención.</p>
+            </div>
+            <div class="segmented" role="group" aria-label="Filtrar citas">
+              <button type="button" class="seg-btn" data-action="filter-citas" data-filter="proximas" aria-pressed="true">Próximas</button>
+              <button type="button" class="seg-btn" data-action="filter-citas" data-filter="todas" aria-pressed="false">Todas</button>
+            </div>
+          </header>
+          <div class="record-list" id="lista-citas"></div>
+          <div class="empty" id="empty-citas" hidden>
+            <span class="empty-icon" aria-hidden="true">
+              <svg class="icon"><use href="#i-calendar-days" /></svg>
+            </span>
+            <p class="empty-title">Sin citas</p>
+            <p class="empty-copy">Agenda una cita para un paciente registrado.</p>
+            <button type="button" class="btn btn-secondary" data-action="open-drawer" data-drawer="cita">Agendar cita</button>
+          </div>
+        </section>
+      </section>
+
+      <!-- Vista: atenciones -->
+      <section class="view" data-view="atenciones" hidden>
+        <section class="panel" aria-labelledby="titulo-atenciones">
+          <header class="panel-head">
+            <div>
+              <h2 id="titulo-atenciones">Historial de atenciones</h2>
+              <p class="panel-sub">Diagnósticos y tratamientos registrados por cita.</p>
+            </div>
+          </header>
+          <div class="record-list" id="lista-atenciones"></div>
+          <div class="empty" id="empty-atenciones" hidden>
+            <span class="empty-icon" aria-hidden="true">
+              <svg class="icon"><use href="#i-file-text" /></svg>
+            </span>
+            <p class="empty-title">Sin atenciones</p>
+            <p class="empty-copy">Registra una atención desde la agenda o desde la ficha del paciente.</p>
+            <button type="button" class="btn btn-secondary" data-action="open-drawer" data-drawer="atencion">Registrar atención</button>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <!-- ============================================================
+       Templates
+       ============================================================ -->
+  <template id="tpl-paciente">
+    <li>
+      <button type="button" class="patient-item" data-action="select-patient">
+        <span class="avatar" data-bind="iniciales" aria-hidden="true"></span>
+        <span class="patient-info">
+          <span class="patient-name" data-bind="nombre"></span>
+          <span class="patient-meta"><span data-bind="dni"></span> · <span data-bind="edad"></span></span>
+          <span class="patient-next" data-bind="proxima" hidden></span>
+        </span>
+        <svg class="icon patient-chevron" aria-hidden="true"><use href="#i-chevron-right" /></svg>
+      </button>
+    </li>
+  </template>
+
+  <template id="tpl-detalle-vacio">
+    <div class="empty empty-detail">
+      <span class="empty-icon" aria-hidden="true">
+        <svg class="icon"><use href="#i-users" /></svg>
+      </span>
+      <p class="empty-title">Selecciona un paciente</p>
+      <p class="empty-copy">Consulta sus datos, próximas citas y atenciones desde un solo lugar.</p>
+    </div>
+  </template>
+
+  <template id="tpl-detalle">
+    <article class="detail">
+      <header class="detail-head">
+        <span class="avatar avatar-lg" data-bind="iniciales" aria-hidden="true"></span>
+        <div class="detail-id">
+          <h2 data-bind="nombre"></h2>
+          <p class="detail-meta">
+            <span data-bind="dni"></span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span data-bind="edad"></span>
+          </p>
+          <p class="detail-contact" data-contact hidden>
+            <span class="contact-item" data-contact-phone hidden>
+              <svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>
+              <span data-bind="telefono"></span>
+            </span>
+            <span class="contact-item" data-contact-email hidden>
+              <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
+              <span data-bind="email"></span>
+            </span>
+          </p>
+        </div>
+        <div class="detail-actions">
+          <button type="button" class="btn btn-primary btn-sm" data-action="cita-paciente">Agendar cita</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-action="atencion-paciente">Registrar atención</button>
+          <button type="button" class="icon-btn danger" data-action="delete-paciente" aria-label="Eliminar paciente">
+            <svg class="icon" aria-hidden="true"><use href="#i-trash-2" /></svg>
+          </button>
+        </div>
+      </header>
+
+      <dl class="stat-row">
+        <div class="stat">
+          <dt>Edad</dt>
+          <dd data-bind="edad"></dd>
+        </div>
+        <div class="stat">
+          <dt>Próximas citas</dt>
+          <dd data-bind="numCitas"></dd>
+        </div>
+        <div class="stat">
+          <dt>Atenciones</dt>
+          <dd data-bind="numAtenciones"></dd>
+        </div>
+      </dl>
+
+      <section class="detail-section">
+        <header class="detail-section-head">
+          <h3>Próximas citas</h3>
+          <button type="button" class="link-btn" data-action="cita-paciente">Agendar</button>
+        </header>
+        <ul class="mini-list" data-list="citas"></ul>
+        <p class="muted small" data-empty="citas">Sin citas próximas.</p>
+      </section>
+
+      <section class="detail-section">
+        <header class="detail-section-head">
+          <h3>Historial de atenciones</h3>
+        </header>
+        <ul class="mini-list" data-list="atenciones"></ul>
+        <p class="muted small" data-empty="atenciones">Sin atenciones registradas.</p>
+      </section>
+    </article>
+  </template>
+
+  <template id="tpl-cita">
+    <article class="record">
+      <div class="date-chip">
+        <span class="date-day" data-bind="dia"></span>
+        <span class="date-month" data-bind="mes"></span>
+        <span class="date-time" data-bind="hora"></span>
+      </div>
+      <div class="record-main">
+        <p class="record-title" data-bind="paciente"></p>
+        <p class="record-meta">
+          <span data-bind="motivo"></span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span data-bind="medico"></span>
+        </p>
+      </div>
+      <span class="badge" data-bind="estado"></span>
+      <div class="record-actions">
+        <button type="button" class="btn btn-secondary btn-sm" data-action="atender-cita">Atender</button>
+        <button type="button" class="icon-btn danger" data-action="delete-cita" aria-label="Eliminar cita">
+          <svg class="icon" aria-hidden="true"><use href="#i-trash-2" /></svg>
+        </button>
+      </div>
+    </article>
+  </template>
+
+  <template id="tpl-cita-mini">
+    <li class="mini-item">
+      <span class="mini-date" data-bind="fecha"></span>
+      <span class="mini-body">
+        <strong data-bind="motivo"></strong>
+        <span data-bind="medico"></span>
+      </span>
+      <span class="badge" data-bind="estado"></span>
+    </li>
+  </template>
+
+  <template id="tpl-atencion">
+    <article class="record record-atencion">
+      <div class="record-icon" aria-hidden="true">
+        <svg class="icon"><use href="#i-file-text" /></svg>
+      </div>
+      <div class="record-main">
+        <p class="record-title">
+          <span data-bind="paciente"></span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span class="record-diagnostico" data-bind="diagnostico"></span>
+        </p>
+        <p class="record-meta"><span data-bind="tratamiento"></span></p>
+        <p class="record-meta small">
+          <span data-bind="fecha"></span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span data-bind="motivo"></span>
+        </p>
+      </div>
+    </article>
+  </template>
+
+  <template id="tpl-atencion-mini">
+    <li class="mini-item">
+      <span class="mini-date" data-bind="fecha"></span>
+      <span class="mini-body">
+        <strong data-bind="diagnostico"></strong>
+        <span data-bind="tratamiento"></span>
+      </span>
+    </li>
+  </template>
+
+  <!-- ============================================================
+       Drawers
+       ============================================================ -->
+  <dialog class="drawer" id="drawer-paciente" aria-labelledby="titulo-drawer-paciente">
+    <form class="drawer-form" id="form-paciente">
+      <header class="drawer-head">
+        <div>
+          <p class="eyebrow">Pacientes</p>
+          <h2 id="titulo-drawer-paciente">Nuevo paciente</h2>
+        </div>
+        <button type="button" class="icon-btn" data-action="close-drawer" aria-label="Cerrar">
+          <svg class="icon" aria-hidden="true"><use href="#i-x" /></svg>
+        </button>
+      </header>
+      <div class="drawer-body">
+        <div class="field">
+          <label for="paciente-nombre">Nombre completo <span class="req" aria-hidden="true">*</span></label>
+          <input id="paciente-nombre" name="nombre" type="text" required autocomplete="name" placeholder="Juan Pérez" />
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="paciente-dni">DNI <span class="req" aria-hidden="true">*</span></label>
+            <input id="paciente-dni" name="dni" type="text" required inputmode="numeric" maxlength="10" autocomplete="off" placeholder="12345678-9" />
+          </div>
+          <div class="field">
+            <label for="paciente-fecha">Fecha de nacimiento <span class="req" aria-hidden="true">*</span></label>
+            <input id="paciente-fecha" name="fechaNacimiento" type="date" required />
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="paciente-telefono">Teléfono</label>
+            <input id="paciente-telefono" name="telefono" type="tel" autocomplete="tel" placeholder="+56 9 1234 5678" />
+          </div>
+          <div class="field">
+            <label for="paciente-email">Email</label>
+            <input id="paciente-email" name="email" type="email" autocomplete="email" placeholder="juan@email.com" />
+          </div>
+        </div>
+      </div>
+      <footer class="drawer-foot">
+        <button type="button" class="btn btn-ghost" data-action="close-drawer">Cancelar</button>
+        <button type="submit" class="btn btn-primary">Guardar paciente</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <dialog class="drawer" id="drawer-cita" aria-labelledby="titulo-drawer-cita">
+    <form class="drawer-form" id="form-cita">
+      <header class="drawer-head">
+        <div>
+          <p class="eyebrow">Agenda</p>
+          <h2 id="titulo-drawer-cita">Agendar cita</h2>
+        </div>
+        <button type="button" class="icon-btn" data-action="close-drawer" aria-label="Cerrar">
+          <svg class="icon" aria-hidden="true"><use href="#i-x" /></svg>
+        </button>
+      </header>
+      <div class="drawer-body">
+        <div class="field">
+          <label for="cita-paciente">Paciente <span class="req" aria-hidden="true">*</span></label>
+          <select id="cita-paciente" name="pacienteId" required>
+            <option value="">Seleccionar paciente…</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cita-fecha">Fecha y hora <span class="req" aria-hidden="true">*</span></label>
+          <input id="cita-fecha" name="fechaCita" type="datetime-local" required />
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="cita-motivo">Motivo <span class="req" aria-hidden="true">*</span></label>
+            <select id="cita-motivo" name="motivo" required>
+              <option value="">Seleccionar motivo…</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cita-medico">Médico <span class="req" aria-hidden="true">*</span></label>
+            <select id="cita-medico" name="medico" required>
+              <option value="">Seleccionar médico…</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <footer class="drawer-foot">
+        <button type="button" class="btn btn-ghost" data-action="close-drawer">Cancelar</button>
+        <button type="submit" class="btn btn-primary">Agendar cita</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <dialog class="drawer" id="drawer-atencion" aria-labelledby="titulo-drawer-atencion">
+    <form class="drawer-form" id="form-atencion">
+      <header class="drawer-head">
+        <div>
+          <p class="eyebrow">Atenciones</p>
+          <h2 id="titulo-drawer-atencion">Registrar atención</h2>
+        </div>
+        <button type="button" class="icon-btn" data-action="close-drawer" aria-label="Cerrar">
+          <svg class="icon" aria-hidden="true"><use href="#i-x" /></svg>
+        </button>
+      </header>
+      <div class="drawer-body">
+        <div class="field">
+          <label for="atencion-cita">Cita <span class="req" aria-hidden="true">*</span></label>
+          <select id="atencion-cita" name="citaId" required>
+            <option value="">Seleccionar cita…</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="atencion-diagnostico">Diagnóstico <span class="req" aria-hidden="true">*</span></label>
+          <input id="atencion-diagnostico" name="diagnostico" type="text" required placeholder="Hipertensión arterial" />
+        </div>
+        <div class="field">
+          <label for="atencion-tratamiento">Tratamiento</label>
+          <input id="atencion-tratamiento" name="tratamiento" type="text" placeholder="Losartán 50 mg cada 24 h" />
+        </div>
+        <div class="field">
+          <label for="atencion-observaciones">Observaciones</label>
+          <textarea id="atencion-observaciones" name="observaciones" rows="3" placeholder="Notas clínicas adicionales"></textarea>
+        </div>
+      </div>
+      <footer class="drawer-foot">
+        <button type="button" class="btn btn-ghost" data-action="close-drawer">Cancelar</button>
+        <button type="submit" class="btn btn-primary">Registrar atención</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
